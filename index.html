@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Souls 🎮</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== PANTALLA DE INICIO ========== -->
+    <header id="inicio" class="portada">
+
+        <div class="contenido">
+            <span class="etiqueta">⚔️ EDICIÓN ESPECIAL ⚔️</span>
+
+            <h1>BIRTHDAY SOULS</h1>
+            <h2>¡Feliz cumpleaños, jugador 1!</h2>
+
+            <img class="foto-portada"
+                 src="img/foto1.jpeg"
+                 alt="Protagonista del cumpleaños">
+
+            <p>
+                Una nueva aventura está a punto de comenzar.
+                ¿Estás preparado para desbloquear tus recuerdos?
+            </p>
+
+            <a href="#perfil" class="boton">
+                ▶ START GAME
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- ========== PERFIL DEL JUGADOR ========== -->
+    <section id="perfil" class="seccion">
+
+        <h2>⚔️ PERFIL DEL PROTAGONISTA</h2>
+
+        <div class="perfil-fotos">
+            <img src="img/foto13.jpeg" alt="Foto del protagonista">
+            <img src="img/foto12.jpeg" alt="Foto especial">
+        </div>
+
+        <div class="panel-jugador">
+            <h3>🎮 JUGADOR 1</h3>
+
+            <p>Nombre: Vic Jacobo</p>
+            <p>Nivel: Por desbloquear</p>
+            <p>Clase: El mejor hermano</p>
+            <p>Habilidad: Ser mi mejor amigo</p>
+
+            <h4>⭐ ESTADÍSTICAS</h4>
+
+            <p>Poder Otaku</p>
+            <progress value="95" max="100"></progress>
+
+            <p>Apoyo</p>
+            <progress value="100" max="100"></progress>
+
+            <p>Espíritu aventurero</p>
+            <progress value="90" max="100"></progress>
+        </div>
+
+        <a href="#nivel1" class="boton">
+            Comenzar misión ⚔️
+        </a>
+
+    </section>
+
+
+    <!-- ========== NIVEL 1 ========== -->
+    <section id="nivel1" class="seccion nivel">
+
+        <h2>🌱 NIVEL 1: EL ORIGEN</h2>
+        <p>Todo héroe tiene un comienzo...</p>
+
+        <div class="galeria">
+            <div class="foto">
+                <img src="img/foto15.jpeg" alt="Infancia 1">
+                <p>Primeros recuerdos</p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto10.jpeg" alt="Infancia 2">
+                <p>Pequeñas aventuras</p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto14.jpeg" alt="Infancia 3">
+                <p>El conquistador de recuerdos</p>
+            </div>
+        </div>
+
+        <a href="#nivel2" class="boton">
+            Siguiente nivel ➜
+        </a>
+
+    </section>
+
+
+    <!-- ========== NIVEL 2 ========== -->
+    <section id="nivel2" class="seccion nivel">
+
+        <h2>🗺️ NIVEL 2: GRANDES AVENTURAS</h2>
+        <p>Los mejores momentos se viven acompañados.</p>
+
+        <div class="galeria">
+            <div class="foto">
+                <img src="img/foto11.jpeg" alt="Aventura 1">
+                <p>Misión especial</p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto9.jpeg" alt="Aventura 2">
+                <p>Recuerdo desbloqueado</p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto6.jpeg" alt="Aventura 3">
+                <p>Una aventura inolvidable</p>
+            </div>
+        </div>
+
+        <a href="#nivel3" class="boton">
+            Siguiente nivel ➜
+        </a>
+
+    </section>
+
+
+    <!-- ========== NIVEL 3 ========== -->
+    <section id="nivel3" class="seccion nivel">
+
+        <h2>⭐ NIVEL 3: RECUERDOS LEGENDARIOS</h2>
+        <p>Los recuerdos más valiosos de nuestra historia.</p>
+
+        <div class="galeria">
+            <div class="foto">
+                <img src="img/foto5.jpeg" alt="Recuerdo 1">
+                <p>Mision secundaria
+                </p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto4.jpeg" alt="Recuerdo 2">
+                <p>Mi hermano, mi apoyo incondicional.
+                </p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto8.jpeg" alt="Recuerdo 3">
+                <p>Gracias por todas ls risas que me has sacado
+                </p>
+            </div>
+
+            <div class="foto">
+                <img src="img/foto7.jpeg" alt="Recuerdo 4">
+                <p>Has llegado al final de esta aventura, pero tu historia apenas comienza.</p>
+            </div>
+        </div>
+
+        <a href="#recompensa" class="boton">
+            Reclamar recompensa 🎁
+        </a>
+
+    </section>
+
+
+    <!-- ========== RECOMPENSA FINAL ========== -->
+    <section id="recompensa" class="seccion">
+
+        <h2>🏆 ¡MISIÓN COMPLETADA!</h2>
+
+        <p>
+            Siempre juntos, hasta donde la vida nos alcance.
+        </p>
+
+        <img class="foto-recompensa"
+             src="img/ss.jpg"
+             alt="Recuerdo especial">
+
+        <div class="cofre">
+            <h3>🎁 COFRE LEGENDARIO</h3>
+
+            <button id="botonSorpresa" class="boton">
+                Abrir recompensa
+            </button>
+
+            <div id="mensajeSorpresa" class="oculto">
+
+                <h3>💌 Carta de cumpleaños</h3>
+
+                <p>
+                    Feliz cumpleaños, ñaño.
+
+                    Gracias por formar parte de
+                    tantos recuerdos increíbles en mi vida,
+                    por todas las cosas que me has enseñado, cultura pop
+                    enserio creo que mucha de personalidad la formaste tu 
+                    porque siempre que recuerdo mi infancia los buenos recuerdos 
+                    son contigo, para mi pasar tiempo contigo era una actividad
+                    que disfrutaba mucho, cuando comprabamos peliculas para ver 
+                    comiendo, guardo mucho esos recuerdos porque pienso que tu no
+                    tuviste la oportunidad de disfrutar muchas cosas que yo si 
+                    pude gracias a todos y a nuestros padres.
+                    Siempre puedes contar conmigo porque para mi tu felicidad es
+                    muy importante, siempre lo ha sido, siempre quiere verte feliz 
+                    y me pone triste pensar que este último año a sido dificil 
+                    para ti, pero entre todo lo que ha pasado y has 
+                    pasado se que vas a salir adelante como siempre los has hecho, 
+                    el agua siempre encuentra el camino dicen, yo te admiro mucho,
+                    hay muchas cosas que no te digo pero para mi eres mi persona 
+                    favorita, donde sea que hagas tu vida te voy a seguir apoyando 
+                    siempre, cuidate mucho y no te rindas que aunque pienses que
+                    es muy tarde para algunas cosas piensa que "Hoy eres lo más 
+                    viejo que has sido nunca, y lo más joven que volverás a ser."
+                    Felices 30 hermano.
+
+                    ¡Te quiero muchísimo! ❤️
+                </p>
+
+                <img class="foto-final"
+                     src="img/foto15.jpeg"
+                     alt="Último recuerdo">
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ========== PIE DE PÁGINA ========== -->
+    <footer>
+        <p>🎮 BIRTHDAY QUEST</p>
+        <p>Creado con ❤️ para el mejor hermano.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
